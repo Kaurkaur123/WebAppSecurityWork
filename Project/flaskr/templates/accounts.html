@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+  </head>
+  <body>
+    <header></header>
+    <main>
+    <table>
+      {% for value in accounts %}
+        <tr>
+          <td> {{ value[0] }}</td>
+          <td> {{ value[1] }}</td>
+          <td> {{ value[2] }}</td>
+          <td> {{ value[3] }}</td>
+        </tr>
+      {% endfor %}
+    </table>
+    <form action="/login" method="post">
+      <label for="username">master username:</label>
+      <input type="text" id="username" name="username" required><br><br>
+      <label for="password">master password:</label>
+      <input type="text" id="password" name="password" required><br><br>
+      <label for="add_account">new master password:</label>
+      <input type="text" id="new_master_password" name="new_master_password" required><br><br>
+      <input type="submit" value="Change master password.">
+    </form>
+    <form action="/login" method="post">
+      <label for="username">master username:</label>
+      <input type="text" id="username" name="username" required><br><br>
+      <label for="password">master password:</label>
+      <input type="text" id="password" name="password" required><br><br>
+      <label for="add_account">service:</label>
+      <input type="text" id="service_add" name="service_add" required><br><br>
+      <label for="username">username:</label>
+      <input type="text" id="username_add" name="username_add" required><br><br>
+      <label for="password">password:</label>
+      <input type="text" id="password_add" name="password_add" required><br><br>
+      <input type="submit" value="Add account to manager.">
+    </form>
+    <form action="/login" method="post">
+      <label for="username">master username:</label>
+      <input type="text" id="username" name="username" required><br><br>
+      <label for="password">master password:</label>
+      <input type="text" id="password" name="password" required><br><br>
+      <label for="add_account">updated service:</label>
+      <input type="text" id="service_update" name="service_update" required><br><br>
+      <label for="username">updated username:</label>
+      <input type="text" id="username_update" name="username_update" required><br><br>
+      <label for="password">updated password:</label>
+      <input type="text" id="password_update" name="password_update" required><br><br>
+      <label for="update_account">account id to update:</label>
+      <input type="text" id="account_to_update" name="account_to_update" required><br><br>
+      <input type="submit" value="Update account for a service in manager.">
+    </form>
+    <form action="/login" method="post">
+      <label for="username">master username:</label>
+      <input type="text" id="username" name="username" required><br><br>
+      <label for="password">master password:</label>
+      <input type="text" id="password" name="password" required><br><br>
+      <label for="remove_account">account id to delete from accounts:</label>
+      <input type="text" id="account_delete" name="account_delete" required><br><br>
+      <input type="submit" value="Delete account for a service from manager.">
+    </form>
+    </main>
+    <footer></footer>
+  </body>
+</html>
